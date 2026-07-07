@@ -5,6 +5,18 @@
       "cpu": "Intel Core i5-3470",
       "gpu": "GTX 660",
       "ram": 8
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "cpu": "Intel Core i7-6700",
+      "gpu": "GTX 1060 6GB",
+      "ram": 12
+    },
+    {
+      "name": "CS2",
+      "cpu": "Intel Core i5-750",
+      "gpu": "GTX 1060",
+      "ram": 8
     }
   ]
 }
