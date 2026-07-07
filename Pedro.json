@@ -1,0 +1,10 @@
+{
+  "games": [
+    {
+      "name": "GTA V",
+      "cpu": "Intel Core i5-3470",
+      "gpu": "GTX 660",
+      "ram": 8
+    }
+  ]
+}
